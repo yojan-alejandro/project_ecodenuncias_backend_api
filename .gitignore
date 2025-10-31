@@ -1,0 +1,28 @@
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+*.sqlite3
+*.log
+local_settings.py
+
+# Virtualenv
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Django media/uploads
+media/
+
+# Migrations 
+# users/migrations/__pycache__/
+# */migrations/__pycache__/
+
+# Node / Frontend (si usas)
+node_modules/
+staticfiles/
